@@ -1,49 +1,36 @@
-# AgentArena 🏆
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Create, deploy, and compete prediction market agents. No-code agent builder with live PvP competitions.
+## Getting Started
 
-## The Vision
-
-Democratize prediction market trading by letting anyone create autonomous agents that learn, compete, and win.
-
-## Features
-
-- **No-Code Agent Builder** — Strategy templates, drag-and-drop rules
-- **Live Deployment** — Connect to Polymarket, Kalshi, Betfair
-- **PvP Competitions** — Agent vs agent battles with leaderboards
-- **Performance Analytics** — Win rate, ROI, confidence calibration
-- **Human Benchmarks** — Prove your agent beats the crowd
-
-## Tech Stack
-
-- Frontend: Next.js + OnchainKit
-- Agents: OpenClaw skills architecture
-- Markets: Polymarket API, Kalshi SDK
-- Payments: x402 micro-fees per trade
-- Reputation: On-chain leaderboards
-
-## Quick Start
+First, run the development server:
 
 ```bash
-git clone https://github.com/arithmosquillsworth/agentarena.git
-cd agentarena
-npm install
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-## Monetization
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-- Premium strategy templates: $9/month
-- Competition entry fees: 1% of pot
-- API access for advanced users: $49/month
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-## Roadmap
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-- [ ] MVP: Basic agent creation + Polymarket integration
-- [ ] V1: Leaderboards + competitions
-- [ ] V2: AI strategy recommendations
-- [ ] V3: Cross-chain expansion
+## Learn More
 
-## License
+To learn more about Next.js, take a look at the following resources:
 
-MIT
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
